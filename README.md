@@ -1,4 +1,4 @@
-Rails app generated with [lewagon/rails-templates](https://github.com/lewagon/rails-templates), created by the [Le Wagon coding bootcamp](https://www.lewagon.com) team.
+team.
 <h1 align="center">
   # <img src="app/assets/images/Hana-logo.png" width="40" alt="HanashiAI logo"> HanashiAI
 </h1>
