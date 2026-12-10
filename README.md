@@ -16,7 +16,6 @@
   <img src="app/assets/images/img1.png" width="180" alt="Home page">
   <img src="app/assets/images/img2.png" width="180" alt="Mission page">
   <img src="app/assets/images/img3.png" width="180" alt="AI practice chat">
-  <img src="app/assets/images/img4.png" width="180" alt="Recording the real visit">
   <img src="app/assets/images//img5.png" width="180" alt="AI feedback">
 </p>
 
