@@ -13,11 +13,11 @@
 </p>
 
 <p align="center">
-  <img src="img1.png" width="180" alt="Home page">
-  <img src="img2.png" width="180" alt="Mission page">
-  <img src="img3.png" width="180" alt="AI practice chat">
-  <img src="img4.png" width="180" alt="Recording the real visit">
-  <img src="img5.png" width="180" alt="AI feedback">
+  <img src="app/assets/images/img1.png" width="180" alt="Home page">
+  <img src="app/assets/images/img2.png" width="180" alt="Mission page">
+  <img src="app/assets/images/img3.png" width="180" alt="AI practice chat">
+  <img src="app/assets/images/img4.png" width="180" alt="Recording the real visit">
+  <img src="app/assets/img5.png" width="180" alt="AI feedback">
 </p>
 
 ## How it works
@@ -28,7 +28,11 @@
 
 Phrases you save become flashcards with spaced repetition.
 
+<<<<<<< HEAD
 ## My contributions
+=======
+## My contribute
+>>>>>>> b06ec31c98b7810eba5f280c8a75980f2713d5d0
 
 - **Place page**: the shop page with its photo, and spoken audio for every phrase.
 - **AI practice chat**: the chat page with an AI shop assistant (OpenAI, background jobs and Turbo Streams), with romaji and auto-scroll.
